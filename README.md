@@ -47,6 +47,23 @@ Turning a **$20 pocket travel router** (**TP-Link TL-MR3020 v1**, single-core 40
 
 ## Target Hardware & Mod Specifications
 
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://openwrt.org/_media/media/tplink/tl-mr3020/tl-mr3020_top-pcb.jpg?w=450&tok=97dc94" alt="TL-MR3020 v1 Top PCB" width="100%" /><br/>
+      <sub><b>Top PCB</b> (Source: <a href="https://openwrt.org/toh/tp-link/tl-mr3020">OpenWrt Wiki</a>)</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://openwrt.org/_media/media/tplink/tl-mr3020/tl-mr3020_bottom-pcb.jpg?w=450&tok=8d16f5" alt="TL-MR3020 v1 Bottom PCB" width="100%" /><br/>
+      <sub><b>Bottom PCB</b> (Source: <a href="https://openwrt.org/toh/tp-link/tl-mr3020">OpenWrt Wiki</a>)</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://openwrt.org/_media/media/tplink/tl-mr3020/tl-mr3020_serial_connector.jpg?w=250&tok=26c863" alt="TL-MR3020 v1 UART Serial Pinout" width="100%" /><br/>
+      <sub><b>UART Serial Pinout (<code>P1</code>)</b> (Source: <a href="https://openwrt.org/toh/tp-link/tl-mr3020">OpenWrt Wiki</a>)</sub>
+    </td>
+  </tr>
+</table>
+
 | Component | Stock TL-MR3020 v1 | Modded (`DOOM-OS`) |
 | :--- | :--- | :--- |
 | **SoC / CPU** | Atheros `AR9330` / `AR9331` — MIPS 24Kc V7.4 Single-Core (`400 MHz`, `265.42 BogoMIPS`, MIPS32r2 BE, Soft-Float) | Same (`400 MHz`) |
