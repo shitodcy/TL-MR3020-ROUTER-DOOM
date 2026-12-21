@@ -31,7 +31,22 @@ Turning a **$20 pocket travel router** (**TP-Link TL-MR3020 v1**, single-core 40
 
 ## Target Hardware & Mod Specifications
 
-> **Hardware Reference (Top PCB, Bottom PCB & UART `P1` Pinout):** See [OpenWrt Wiki — TP-Link TL-MR3020](https://openwrt.org/toh/tp-link/tl-mr3020) *(OpenWrt blocks external hotlinking via GitHub's Camo proxy)*.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="images/tl-mr3020_top-pcb.jpg" alt="TL-MR3020 v1 Top PCB" width="100%" /><br/>
+      <sub><b>Top PCB</b> — Source: <a href="https://openwrt.org/toh/tp-link/tl-mr3020">OpenWrt Wiki</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>)</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="images/tl-mr3020_bottom-pcb.jpg" alt="TL-MR3020 v1 Bottom PCB" width="100%" /><br/>
+      <sub><b>Bottom PCB</b> — Source: <a href="https://openwrt.org/toh/tp-link/tl-mr3020">OpenWrt Wiki</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>)</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="images/tl-mr3020_serial_connector.jpg" alt="TL-MR3020 v1 UART Serial Pinout" width="100%" /><br/>
+      <sub><b>UART Serial Pinout (<code>P1</code>)</b> — Source: <a href="https://openwrt.org/toh/tp-link/tl-mr3020">OpenWrt Wiki</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>)</sub>
+    </td>
+  </tr>
+</table>
 
 | Component | Stock TL-MR3020 v1 | Modded (`DOOM-OS`) |
 | :--- | :--- | :--- |
@@ -151,3 +166,10 @@ CFLAGS="--target=mips-linux-musl -EB -march=mips32r2 -mtune=24kc -msoft-float -O
 
 # Link statically with ld.lld -m elf32btsmip -static --gc-sections -s
 ```
+
+---
+
+## Credits & Attribution
+
+* **Hardware & UART Reference Photos** (`images/tl-mr3020_top-pcb.jpg`, `images/tl-mr3020_bottom-pcb.jpg`, `images/tl-mr3020_serial_connector.jpg`): Sourced from the [OpenWrt Wiki — TP-Link TL-MR3020](https://openwrt.org/toh/tp-link/tl-mr3020), licensed under [CC BY-SA 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
+* **DOOM Engine:** Based on [`ozkl/doomgeneric`](https://github.com/ozkl/doomgeneric) (GPL-2.0) and the original Shareware **DOOM** (`doom1.wad`) by id Software.
