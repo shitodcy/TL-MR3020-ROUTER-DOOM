@@ -12,33 +12,17 @@ Turning a **$20 pocket travel router** (**TP-Link TL-MR3020 v1**, single-core 40
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="images/doom-native-320x200.png" alt="Native 320x200 RGB565 Stream at 48.1 FPS" width="100%" /><br/>
-      <sub><b>Native 320×200 RGB565 Mode (<code>doom-net</code>):</b> 48.1 FPS crisp pixel-perfect render over TCP:6666</sub>
+    <td align="center" width="33%">
+      <img src="images/doom-ansi-title.jpg" alt="DOOM Title Screen on TL-MR3020" width="100%" /><br/>
+      <sub><b>DOOM Title Screen:</b> Running natively on <code>DOOM-OS</code> (AR9331 400 MHz)</sub>
     </td>
-    <td align="center" width="50%">
-      <img src="images/doom-ansi-title.jpg" alt="DOOM Title Screen on DOOM-OS Minimal Linux" width="100%" /><br/>
-      <sub><b>DOOM-OS Minimal Linux (Telnet ANSI):</b> TrueColor 24-bit half-block render without USB flash drive</sub>
+    <td align="center" width="33%">
+      <img src="images/doom-ansi-menu.png" alt="DOOM Menu on TL-MR3020" width="100%" /><br/>
+      <sub><b>In-Game Menu:</b> Native <code>320×200</code> crisp render on TL-MR3020 v1</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="images/doom-e1m1-combat.png" alt="DOOM E1M1 Hangar Combat" width="100%" /><br/>
-      <sub><b>E1M1 Hangar Combat:</b> Playing Knee-Deep in the Dead (<code>I'm Too Young To Die</code>) over Telnet</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="images/pcb-uart-p1.jpg" alt="TL-MR3020 v1 PCB with Soldered UART P1 Header" width="100%" /><br/>
-      <sub><b>Hardware Mod:</b> AR9331 SoC, Zentel 32 MiB DDR1, W25Q64 8 MB flash upgrade &amp; soldered <code>P1</code> UART header</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="images/doom-ansi-menu.png" alt="DOOM ANSI Menu on TL-MR3020" width="100%" /><br/>
-      <sub><b>Initial ANSI Render:</b> TrueColor menu running on the 400 MHz MIPS 24Kc CPU</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="images/doom-skill-menu.png" alt="DOOM Skill Select Menu" width="100%" /><br/>
-      <sub><b>Skill Menu:</b> Automated &amp; interactive gameplay verification via Telnet</sub>
+    <td align="center" width="33%">
+      <img src="images/doom-e1m1-combat.png" alt="DOOM E1M1 Hangar Gameplay" width="100%" /><br/>
+      <sub><b>E1M1 Hangar Gameplay:</b> Smooth 48 FPS native RGB565 / Telnet play</sub>
     </td>
   </tr>
 </table>
@@ -47,22 +31,7 @@ Turning a **$20 pocket travel router** (**TP-Link TL-MR3020 v1**, single-core 40
 
 ## Target Hardware & Mod Specifications
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://openwrt.org/_media/media/tplink/tl-mr3020/tl-mr3020_top-pcb.jpg?w=450&tok=97dc94" alt="TL-MR3020 v1 Top PCB" width="100%" /><br/>
-      <sub><b>Top PCB</b> (Source: <a href="https://openwrt.org/toh/tp-link/tl-mr3020">OpenWrt Wiki</a>)</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://openwrt.org/_media/media/tplink/tl-mr3020/tl-mr3020_bottom-pcb.jpg?w=450&tok=8d16f5" alt="TL-MR3020 v1 Bottom PCB" width="100%" /><br/>
-      <sub><b>Bottom PCB</b> (Source: <a href="https://openwrt.org/toh/tp-link/tl-mr3020">OpenWrt Wiki</a>)</sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://openwrt.org/_media/media/tplink/tl-mr3020/tl-mr3020_serial_connector.jpg?w=250&tok=26c863" alt="TL-MR3020 v1 UART Serial Pinout" width="100%" /><br/>
-      <sub><b>UART Serial Pinout (<code>P1</code>)</b> (Source: <a href="https://openwrt.org/toh/tp-link/tl-mr3020">OpenWrt Wiki</a>)</sub>
-    </td>
-  </tr>
-</table>
+> **Hardware Reference (Top PCB, Bottom PCB & UART `P1` Pinout):** See [OpenWrt Wiki — TP-Link TL-MR3020](https://openwrt.org/toh/tp-link/tl-mr3020) *(OpenWrt blocks external hotlinking via GitHub's Camo proxy)*.
 
 | Component | Stock TL-MR3020 v1 | Modded (`DOOM-OS`) |
 | :--- | :--- | :--- |
